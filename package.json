@@ -48,7 +48,7 @@
   },
   "bugs": "https://github.com/omnidotdev/cadence/issues",
   "author": "Omni <hey@omni.dev>",
-  "packageManager": "bun@1.4.4",
+  "packageManager": "bun@1.5.0",
   "dependencies": {
     "@internationalized/date": "^3.10.1"
   },
